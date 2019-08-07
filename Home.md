@@ -1,11 +1,17 @@
-**Classes:**
+### Classes
 - [Client](https://github.com/HidekiHrk/JLDB/wiki/Client)
 - [Table](https://github.com/HidekiHrk/JLDB/wiki/Table)
 - [Row](https://github.com/HidekiHrk/JLDB/wiki/Row)
 
 *I know, it's so much simple xD*
 
-**Getting Started**
+### Install
+```python
+pip install JLDB
+```
+
+### Getting Started
+
 ```python
 from jldb import Client
 
@@ -22,9 +28,9 @@ client.commit()
 # output: 0 bar 22 300.0
 ```
 
-*All db classes have support to with statements*
+*All db classes have support to **with** statements*
 
-**Example**
+**Example:**
 ```python
 from jldb import Client
 
