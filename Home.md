@@ -1,5 +1,3 @@
-# Home
-
 **Classes:**
 - [Client](https://github.com/HidekiHrk/JLDB/blob/master/docs/client.md)
 - [Table](https://github.com/HidekiHrk/JLDB/blob/master/docs/table.md)
