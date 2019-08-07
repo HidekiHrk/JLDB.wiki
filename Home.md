@@ -7,7 +7,7 @@
 
 ### Install
 ```python
-pip install JLDB
+py -m pip install JLDB
 ```
 
 ### Getting Started
