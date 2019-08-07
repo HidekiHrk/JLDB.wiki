@@ -1,4 +1,4 @@
-##### [Return to the docs](https://github.com/HidekiHrk/JLDB/blob/master/docs/main.md)
+#### [Home](https://github.com/HidekiHrk/JLDB/wiki)
 
 ### Properties:
 
@@ -25,7 +25,7 @@ print(row1.foo.name)
 
 # output: bar
 ```
-*Return: [Table](https://github.com/HidekiHrk/JLDB/blob/master/docs/table.md)*
+*Return: [Table](https://github.com/HidekiHrk/JLDB/wiki/Table)*
 
 - remove_table(table_id: str) : *it's like "add_table", but it removes a table from the database;*
 
