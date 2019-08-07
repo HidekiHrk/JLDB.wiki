@@ -1,7 +1,7 @@
 **Classes:**
-- [Client](https://github.com/HidekiHrk/JLDB/blob/master/docs/client.md)
-- [Table](https://github.com/HidekiHrk/JLDB/blob/master/docs/table.md)
-- [Row](https://github.com/HidekiHrk/JLDB/blob/master/docs/row.md)
+- [Client](https://github.com/HidekiHrk/JLDB/wiki/Client)
+- [Table](https://github.com/HidekiHrk/JLDB/wiki/Table)
+- [Row](https://github.com/HidekiHrk/JLDB/wiki/Row)
 
 *I know, it's so much simple xD*
 
